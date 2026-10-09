@@ -1,0 +1,8 @@
+:HL["/beachbaby-demo/_next/static/chunks/1ny2rw4kwvjix.css","style"]
+:HL["/beachbaby-demo/_next/static/media/01e4147cff8141ee-s.p.3huc2loe0ie8a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/beachbaby-demo/_next/static/media/5c285b27cdda1fe8-s.p.2_mbdogr7ni8i.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/beachbaby-demo/_next/static/media/8bd76523131fa0fc-s.p.1pvupmngxrt5z.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/beachbaby-demo/assets/beach-family-portrait-640.webp","image",{"imageSrcSet":"/beachbaby-demo/assets/beach-family-portrait-360.webp 360w, /beachbaby-demo/assets/beach-family-portrait-640.webp 640w, /beachbaby-demo/assets/beach-family-portrait-960.webp 960w, /beachbaby-demo/assets/beach-family-portrait-1440.webp 1440w","imageSizes":"(max-width: 640px) 90vw, 46vw"}]
+:HL["/beachbaby-demo/assets/logo-display.png","image"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"o_i7OknySYwJLumJ4fl9T","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

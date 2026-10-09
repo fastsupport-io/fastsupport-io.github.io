@@ -1,0 +1,5 @@
+:HL["/beachbaby-demo/_next/static/chunks/1ny2rw4kwvjix.css","style"]
+:HL["/beachbaby-demo/assets/beach-family-portrait-640.webp","image",{"imageSrcSet":"/beachbaby-demo/assets/beach-family-portrait-360.webp 360w, /beachbaby-demo/assets/beach-family-portrait-640.webp 640w, /beachbaby-demo/assets/beach-family-portrait-960.webp 960w, /beachbaby-demo/assets/beach-family-portrait-1440.webp 1440w","imageSizes":"(max-width: 640px) 90vw, 46vw"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"o_i7OknySYwJLumJ4fl9T","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
